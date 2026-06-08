@@ -1,6 +1,10 @@
 MIT License
 
+<<<<<<< HEAD
+Copyright (c) 2026 Eduardo Fuentes (BIO-NEXUS 67)
+=======
 Copyright (c) 2026 demitry001-sketch
+>>>>>>> cb103cddf755ef8b191e5f74e74962aeef5eeef8
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
@@ -19,3 +23,14 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+<<<<<<< HEAD
+
+---
+
+Aviso Legal Adicional:
+- Este software se proporciona "tal cual" sin garantía
+- No nos hacemos responsables de pérdidas financieras
+- Use responsablemente, especialmente con transacciones reales en blockchain
+- Verifique los términos de Solana y Phantom Wallet antes de usar
+=======
+>>>>>>> cb103cddf755ef8b191e5f74e74962aeef5eeef8
